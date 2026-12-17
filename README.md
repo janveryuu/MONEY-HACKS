@@ -1,8 +1,9 @@
 # Devlog
 
-Daily log of what I built, auto-generated from my GitHub activity. **21 entries.**
+Daily log of what I built, auto-generated from my GitHub activity. **22 entries.**
 
 ## Recent
+- [2026-12-18](entries/2026/2026-12-18.md)
 - [2026-12-17](entries/2026/2026-12-17.md)
 - [2026-12-16](entries/2026/2026-12-16.md)
 - [2026-12-15](entries/2026/2026-12-15.md)
